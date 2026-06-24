@@ -1,0 +1,207 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<bpmn2:definitions xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.omg.org/bpmn20" xmlns:bpmn2="http://www.omg.org/spec/BPMN/20100524/MODEL" xmlns:bpmndi="http://www.omg.org/spec/BPMN/20100524/DI" xmlns:bpsim="http://www.bpsim.org/schemas/1.0" xmlns:dc="http://www.omg.org/spec/DD/20100524/DC" xmlns:di="http://www.omg.org/spec/DD/20100524/DI" xmlns:drools="http://www.jboss.org/drools" id="_xXJg4GqIEfG_ObYCYYnUfQ" xsi:schemaLocation="http://www.omg.org/spec/BPMN/20100524/MODEL BPMN20.xsd http://www.jboss.org/drools drools.xsd http://www.bpsim.org/schemas/1.0 bpsim.xsd http://www.omg.org/spec/DD/20100524/DC DC.xsd http://www.omg.org/spec/DD/20100524/DI DI.xsd " exporter="jBPM Process Modeler" exporterVersion="2.0" targetNamespace="http://www.omg.org/bpmn20">
+  <bpmn2:process id="practicemessageevents.practicemessageevents" drools:packageName="com.myspace.practicemessageevents" drools:version="1.0" drools:adHoc="false" name="practice message events" isExecutable="true" processType="Public">
+    <bpmn2:laneSet id="_xXJg4WqIEfG_ObYCYYnUfQ">
+      <bpmn2:lane id="_0EDA20B1-4BFC-45F3-BED1-4B9D428118D6" name="customer">
+        <bpmn2:extensionElements>
+          <drools:metaData name="elementname">
+            <drools:metaValue><![CDATA[customer]]></drools:metaValue>
+          </drools:metaData>
+        </bpmn2:extensionElements>
+      </bpmn2:lane>
+    </bpmn2:laneSet>
+    <bpmn2:sequenceFlow id="_2F5A054A-D1FE-4F13-A4A2-E82CD0D9301A" sourceRef="_82323BF5-341D-47CF-A7C6-CEC7C2AB825D" targetRef="_7B4AF57A-F208-4828-A76E-FB1474152698"/>
+    <bpmn2:sequenceFlow id="_6913B826-5E08-4C93-A7AE-CB2822EE5DA2" sourceRef="_B5AB1DDD-2075-4945-80D2-91B1023AE661" targetRef="_1D404968-E163-4DFA-938C-55115F262F5F">
+      <bpmn2:extensionElements>
+        <drools:metaData name="isAutoConnection.source">
+          <drools:metaValue><![CDATA[true]]></drools:metaValue>
+        </drools:metaData>
+        <drools:metaData name="isAutoConnection.target">
+          <drools:metaValue><![CDATA[true]]></drools:metaValue>
+        </drools:metaData>
+      </bpmn2:extensionElements>
+    </bpmn2:sequenceFlow>
+    <bpmn2:sequenceFlow id="_EEE314EF-2A23-447C-B8AA-2FF7FB904F21" sourceRef="_7B4AF57A-F208-4828-A76E-FB1474152698" targetRef="_3094E298-A8D2-49AF-9FC2-26AF2DA97E31">
+      <bpmn2:extensionElements>
+        <drools:metaData name="isAutoConnection.source">
+          <drools:metaValue><![CDATA[true]]></drools:metaValue>
+        </drools:metaData>
+        <drools:metaData name="isAutoConnection.target">
+          <drools:metaValue><![CDATA[true]]></drools:metaValue>
+        </drools:metaData>
+      </bpmn2:extensionElements>
+    </bpmn2:sequenceFlow>
+    <bpmn2:sequenceFlow id="_8E940D37-0520-41CE-A9FC-FCABCC45539F" sourceRef="_23264E89-1E70-4A20-AC9C-2900DA72A354" targetRef="_B5AB1DDD-2075-4945-80D2-91B1023AE661">
+      <bpmn2:extensionElements>
+        <drools:metaData name="isAutoConnection.source">
+          <drools:metaValue><![CDATA[true]]></drools:metaValue>
+        </drools:metaData>
+        <drools:metaData name="isAutoConnection.target">
+          <drools:metaValue><![CDATA[true]]></drools:metaValue>
+        </drools:metaData>
+      </bpmn2:extensionElements>
+    </bpmn2:sequenceFlow>
+    <bpmn2:sequenceFlow id="_568D729C-E3EB-4994-B590-C184BFF604F0" sourceRef="_3094E298-A8D2-49AF-9FC2-26AF2DA97E31" targetRef="_23264E89-1E70-4A20-AC9C-2900DA72A354">
+      <bpmn2:extensionElements>
+        <drools:metaData name="isAutoConnection.source">
+          <drools:metaValue><![CDATA[true]]></drools:metaValue>
+        </drools:metaData>
+        <drools:metaData name="isAutoConnection.target">
+          <drools:metaValue><![CDATA[true]]></drools:metaValue>
+        </drools:metaData>
+      </bpmn2:extensionElements>
+    </bpmn2:sequenceFlow>
+    <bpmn2:startEvent id="_82323BF5-341D-47CF-A7C6-CEC7C2AB825D" name="customer has ordered book">
+      <bpmn2:extensionElements>
+        <drools:metaData name="elementname">
+          <drools:metaValue><![CDATA[customer has ordered book]]></drools:metaValue>
+        </drools:metaData>
+      </bpmn2:extensionElements>
+      <bpmn2:outgoing>_2F5A054A-D1FE-4F13-A4A2-E82CD0D9301A</bpmn2:outgoing>
+      <bpmn2:messageEventDefinition id="_xXJg4mqIEfG_ObYCYYnUfQ"/>
+    </bpmn2:startEvent>
+    <bpmn2:endEvent id="_1D404968-E163-4DFA-938C-55115F262F5F" name="payment confirmation sent">
+      <bpmn2:extensionElements>
+        <drools:metaData name="elementname">
+          <drools:metaValue><![CDATA[payment confirmation sent]]></drools:metaValue>
+        </drools:metaData>
+      </bpmn2:extensionElements>
+      <bpmn2:incoming>_6913B826-5E08-4C93-A7AE-CB2822EE5DA2</bpmn2:incoming>
+      <bpmn2:messageEventDefinition id="_xXJg42qIEfG_ObYCYYnUfQ"/>
+    </bpmn2:endEvent>
+    <bpmn2:scriptTask id="_7B4AF57A-F208-4828-A76E-FB1474152698" name="Send book and invoice to customer" scriptFormat="http://www.java.com/java">
+      <bpmn2:extensionElements>
+        <drools:metaData name="elementname">
+          <drools:metaValue><![CDATA[Send book and invoice to customer]]></drools:metaValue>
+        </drools:metaData>
+      </bpmn2:extensionElements>
+      <bpmn2:incoming>_2F5A054A-D1FE-4F13-A4A2-E82CD0D9301A</bpmn2:incoming>
+      <bpmn2:outgoing>_EEE314EF-2A23-447C-B8AA-2FF7FB904F21</bpmn2:outgoing>
+    </bpmn2:scriptTask>
+    <bpmn2:scriptTask id="_B5AB1DDD-2075-4945-80D2-91B1023AE661" name="send payment confirmation" scriptFormat="http://www.java.com/java">
+      <bpmn2:extensionElements>
+        <drools:metaData name="elementname">
+          <drools:metaValue><![CDATA[send payment confirmation]]></drools:metaValue>
+        </drools:metaData>
+      </bpmn2:extensionElements>
+      <bpmn2:incoming>_8E940D37-0520-41CE-A9FC-FCABCC45539F</bpmn2:incoming>
+      <bpmn2:outgoing>_6913B826-5E08-4C93-A7AE-CB2822EE5DA2</bpmn2:outgoing>
+    </bpmn2:scriptTask>
+    <bpmn2:intermediateCatchEvent id="_3094E298-A8D2-49AF-9FC2-26AF2DA97E31" name="book and invoice sent">
+      <bpmn2:extensionElements>
+        <drools:metaData name="elementname">
+          <drools:metaValue><![CDATA[book and invoice sent]]></drools:metaValue>
+        </drools:metaData>
+      </bpmn2:extensionElements>
+      <bpmn2:incoming>_EEE314EF-2A23-447C-B8AA-2FF7FB904F21</bpmn2:incoming>
+      <bpmn2:outgoing>_568D729C-E3EB-4994-B590-C184BFF604F0</bpmn2:outgoing>
+      <bpmn2:messageEventDefinition id="_xXJg5GqIEfG_ObYCYYnUfQ"/>
+    </bpmn2:intermediateCatchEvent>
+    <bpmn2:intermediateCatchEvent id="_23264E89-1E70-4A20-AC9C-2900DA72A354" name="payment received">
+      <bpmn2:extensionElements>
+        <drools:metaData name="elementname">
+          <drools:metaValue><![CDATA[payment received]]></drools:metaValue>
+        </drools:metaData>
+      </bpmn2:extensionElements>
+      <bpmn2:incoming>_568D729C-E3EB-4994-B590-C184BFF604F0</bpmn2:incoming>
+      <bpmn2:outgoing>_8E940D37-0520-41CE-A9FC-FCABCC45539F</bpmn2:outgoing>
+      <bpmn2:messageEventDefinition id="_xXJg5WqIEfG_ObYCYYnUfQ"/>
+    </bpmn2:intermediateCatchEvent>
+  </bpmn2:process>
+  <bpmndi:BPMNDiagram id="_xXJg5mqIEfG_ObYCYYnUfQ">
+    <bpmndi:BPMNPlane id="_xXJg52qIEfG_ObYCYYnUfQ" bpmnElement="practicemessageevents.practicemessageevents">
+      <bpmndi:BPMNShape id="shape__23264E89-1E70-4A20-AC9C-2900DA72A354" bpmnElement="_23264E89-1E70-4A20-AC9C-2900DA72A354">
+        <dc:Bounds height="56.0" width="56.0" x="665.0" y="319.0"/>
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="shape__3094E298-A8D2-49AF-9FC2-26AF2DA97E31" bpmnElement="_3094E298-A8D2-49AF-9FC2-26AF2DA97E31">
+        <dc:Bounds height="56.0" width="56.0" x="487.0" y="319.0"/>
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="shape__B5AB1DDD-2075-4945-80D2-91B1023AE661" bpmnElement="_B5AB1DDD-2075-4945-80D2-91B1023AE661">
+        <dc:Bounds height="102.0" width="154.0" x="801.0" y="296.0"/>
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="shape__7B4AF57A-F208-4828-A76E-FB1474152698" bpmnElement="_7B4AF57A-F208-4828-A76E-FB1474152698">
+        <dc:Bounds height="102.0" width="154.0" x="253.0" y="296.0"/>
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="shape__1D404968-E163-4DFA-938C-55115F262F5F" bpmnElement="_1D404968-E163-4DFA-938C-55115F262F5F">
+        <dc:Bounds height="56.0" width="56.0" x="1035.0" y="319.0"/>
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="shape__82323BF5-341D-47CF-A7C6-CEC7C2AB825D" bpmnElement="_82323BF5-341D-47CF-A7C6-CEC7C2AB825D">
+        <dc:Bounds height="56.0" width="56.0" x="127.0" y="319.0"/>
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="shape__0EDA20B1-4BFC-45F3-BED1-4B9D428118D6" bpmnElement="_0EDA20B1-4BFC-45F3-BED1-4B9D428118D6">
+        <dc:Bounds height="200.0" width="1204.0" x="42.0" y="3.1017241"/>
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNEdge id="edge_shape__3094E298-A8D2-49AF-9FC2-26AF2DA97E31_to_shape__23264E89-1E70-4A20-AC9C-2900DA72A354" bpmnElement="_568D729C-E3EB-4994-B590-C184BFF604F0">
+        <di:waypoint xsi:type="dc:Point" x="543.0" y="347.0"/>
+        <di:waypoint xsi:type="dc:Point" x="665.0" y="347.0"/>
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="edge_shape__23264E89-1E70-4A20-AC9C-2900DA72A354_to_shape__B5AB1DDD-2075-4945-80D2-91B1023AE661" bpmnElement="_8E940D37-0520-41CE-A9FC-FCABCC45539F">
+        <di:waypoint xsi:type="dc:Point" x="721.0" y="347.0"/>
+        <di:waypoint xsi:type="dc:Point" x="801.0" y="347.0"/>
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="edge_shape__7B4AF57A-F208-4828-A76E-FB1474152698_to_shape__3094E298-A8D2-49AF-9FC2-26AF2DA97E31" bpmnElement="_EEE314EF-2A23-447C-B8AA-2FF7FB904F21">
+        <di:waypoint xsi:type="dc:Point" x="407.0" y="347.0"/>
+        <di:waypoint xsi:type="dc:Point" x="487.0" y="347.0"/>
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="edge_shape__B5AB1DDD-2075-4945-80D2-91B1023AE661_to_shape__1D404968-E163-4DFA-938C-55115F262F5F" bpmnElement="_6913B826-5E08-4C93-A7AE-CB2822EE5DA2">
+        <di:waypoint xsi:type="dc:Point" x="955.0" y="347.0"/>
+        <di:waypoint xsi:type="dc:Point" x="1035.0" y="347.0"/>
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="edge_shape__82323BF5-341D-47CF-A7C6-CEC7C2AB825D_to_shape__7B4AF57A-F208-4828-A76E-FB1474152698" bpmnElement="_2F5A054A-D1FE-4F13-A4A2-E82CD0D9301A">
+        <di:waypoint xsi:type="dc:Point" x="155.0" y="347.0"/>
+        <di:waypoint xsi:type="dc:Point" x="253.0" y="347.0"/>
+      </bpmndi:BPMNEdge>
+    </bpmndi:BPMNPlane>
+  </bpmndi:BPMNDiagram>
+  <bpmn2:relationship id="_xXJg6GqIEfG_ObYCYYnUfQ" type="BPSimData">
+    <bpmn2:extensionElements>
+      <bpsim:BPSimData>
+        <bpsim:Scenario xsi:type="bpsim:Scenario" id="default" name="Simulationscenario">
+          <bpsim:ScenarioParameters xsi:type="bpsim:ScenarioParameters"/>
+          <bpsim:ElementParameters xsi:type="bpsim:ElementParameters" elementRef="_B5AB1DDD-2075-4945-80D2-91B1023AE661" id="_xXJg6WqIEfG_ObYCYYnUfQ">
+            <bpsim:TimeParameters xsi:type="bpsim:TimeParameters">
+              <bpsim:ProcessingTime xsi:type="bpsim:Parameter">
+                <bpsim:NormalDistribution mean="0.0" standardDeviation="0.0"/>
+              </bpsim:ProcessingTime>
+            </bpsim:TimeParameters>
+            <bpsim:ResourceParameters xsi:type="bpsim:ResourceParameters">
+              <bpsim:Availability xsi:type="bpsim:Parameter">
+                <bpsim:FloatingParameter value="0.0"/>
+              </bpsim:Availability>
+              <bpsim:Quantity xsi:type="bpsim:Parameter">
+                <bpsim:FloatingParameter value="0.0"/>
+              </bpsim:Quantity>
+            </bpsim:ResourceParameters>
+            <bpsim:CostParameters xsi:type="bpsim:CostParameters">
+              <bpsim:UnitCost xsi:type="bpsim:Parameter">
+                <bpsim:FloatingParameter value="0.0"/>
+              </bpsim:UnitCost>
+            </bpsim:CostParameters>
+          </bpsim:ElementParameters>
+          <bpsim:ElementParameters xsi:type="bpsim:ElementParameters" elementRef="_7B4AF57A-F208-4828-A76E-FB1474152698" id="_xXJg6mqIEfG_ObYCYYnUfQ">
+            <bpsim:TimeParameters xsi:type="bpsim:TimeParameters">
+              <bpsim:ProcessingTime xsi:type="bpsim:Parameter">
+                <bpsim:NormalDistribution mean="0.0" standardDeviation="0.0"/>
+              </bpsim:ProcessingTime>
+            </bpsim:TimeParameters>
+            <bpsim:ResourceParameters xsi:type="bpsim:ResourceParameters">
+              <bpsim:Availability xsi:type="bpsim:Parameter">
+                <bpsim:FloatingParameter value="0.0"/>
+              </bpsim:Availability>
+              <bpsim:Quantity xsi:type="bpsim:Parameter">
+                <bpsim:FloatingParameter value="0.0"/>
+              </bpsim:Quantity>
+            </bpsim:ResourceParameters>
+            <bpsim:CostParameters xsi:type="bpsim:CostParameters">
+              <bpsim:UnitCost xsi:type="bpsim:Parameter">
+                <bpsim:FloatingParameter value="0.0"/>
+              </bpsim:UnitCost>
+            </bpsim:CostParameters>
+          </bpsim:ElementParameters>
+        </bpsim:Scenario>
+      </bpsim:BPSimData>
+    </bpmn2:extensionElements>
+    <bpmn2:source>_xXJg4GqIEfG_ObYCYYnUfQ</bpmn2:source>
+    <bpmn2:target>_xXJg4GqIEfG_ObYCYYnUfQ</bpmn2:target>
+  </bpmn2:relationship>
+</bpmn2:definitions>
